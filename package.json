@@ -1,0 +1,12 @@
+{
+  "name": "nuxt-inline-styles-css-modules-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "check": "nuxt build && node check.js"
+  },
+  "dependencies": {
+    "nuxt": "^4.4.4"
+  }
+}
